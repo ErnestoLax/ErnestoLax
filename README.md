@@ -14,10 +14,10 @@ I enjoy building tools, exploring algorithms and working on projects at the inte
 [![SCMAlgebras](https://github-readme-stats.vercel.app/api/pin/?username=ErnestoLax&repo=SCMAlgebras)](https://github.com/ErnestoLax/SCMAlgebras)
 
 ## 🛠️ Tech Stack
-### 💻 Programming Languages
+### 💻 Programming languages
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 [![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
-### Scripting
+### >_ Scripting
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff)](#)
 [![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?logo=lua&logoColor=white)](#)
 ### 📄 Typesetting & Publishing
