@@ -1,5 +1,5 @@
 # Welcome to my page, my name is Ernesto👋 
-🎓  I am currently a Teaching Assistant in **Discrete Mathematics** at the [University of Messina](https://www.unime.it/).
+🎓  I am currently a Research Fellow at the [University of Messina](https://www.unime.it/) under project SMASH - "Smart Management and Assistance System for Healthcare", supervised by Prof. [Giorgio Mario Grasso](https://unifind.unime.it/get/person/025768)
 
 I'm passionate about mathematics, computer science and software development.
 I enjoy building tools, exploring algorithms and working on projects at the intersection of theory and technology.
